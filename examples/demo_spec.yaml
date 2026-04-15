@@ -1,0 +1,19 @@
+task: 給催進度客戶發一條微信回覆
+goal: >
+  更像真人自然發送的中文微信，不要模板腔，不要太像AI潤色文案。
+  礼貌、清楚、可信，語氣穩一點，別過度道歉。
+style_notes:
+  - 像專案负责人本人發出的微信
+  - 口语化一點，但不能太随便
+  - 讓對方感受到你在跟進，而不是在敷衍
+hard_constraints:
+  min_chars: 35
+  max_chars: 95
+  must_include:
+    - 明天下午
+    - 財務
+  banned_phrases:
+    - 感謝您的理解與支持
+    - 如有任何問題請随時聯絡
+evaluator:
+  minimum_improvement: 0.015

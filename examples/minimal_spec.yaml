@@ -1,0 +1,8 @@
+task: 給催進度客戶發微信回覆
+hard_constraints:
+  max_chars: 90
+  must_include:
+  - 明天下午
+  - 財務
+evaluator:
+  minimum_improvement: 0.015
