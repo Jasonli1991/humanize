@@ -274,7 +274,7 @@ def infer_task(unclaimed: list[str], original: str, text: str) -> str:
         if capture:
             normalized = capture.group(1).strip(" ，。,:：")
         normalized = re.sub(
-            rf"({humanize_suffix}|改得更像真人一點|改得更自然(?:一點)?|改得更像人話|優化一下|優化這條中文溝通消息|生成並優化一條中文溝通消息|潢色一下)",,
+            rf"({humanize_suffix}|改得更像真人一點|改得更自然(?:一點)?|改得更像人話|優化一下|優化這條中文溝通消息|生成並優化一條中文溝通消息|潢色一下)",
             "",
             normalized,
         )
